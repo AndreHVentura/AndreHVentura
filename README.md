@@ -32,48 +32,29 @@ Você pode conhecer meus projetos acadêmicos, profissionais e pessoais através
     <img
         alt="Linguagens de programação"
         title="Linguagens de programação"
-        src="https://img.shields.io/badge/Linguagens-5%2B%20-3178C6?style=for-the-badge&labelColor=30363D&logo=codeigniter&logoColor=white"
+        src="https://img.shields.io/badge/Linguagens-5%2B-3178C6?style=for-the-badge&labelColor=30363D&logo=codeigniter&logoColor=white"
     />
 </p>
 
----
-
-## Habilidades técnicas
-
-### Front-end
-
 <p align="left">
-    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react&theme=dark" alt="HTML, CSS, JavaScript, TypeScript e React" />
+    <img
+        align="center"
+        width="51%"
+        alt="Estatísticas do GitHub"
+        src="https://github-stats-extended.vercel.app/api?username=AndreHVentura&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br"
+    />
+    <img
+        align="center"
+        width="46%"
+        alt="Linguagens mais utilizadas"
+        src="https://github-stats-extended.vercel.app/api/top-langs/?username=AndreHVentura&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=8"
+    />
 </p>
 
-### Back-end
+## Linguagens e Tecnologias
 
 <p align="left">
-    <img src="https://skillicons.dev/icons?i=nodejs,prisma,express,fastapi,python&theme=dark" alt="Node.js, PHP, Prisma, Express, FastApi e Python" />
-</p>
-
-### Banco de dados
-
-<p align="left">
-    <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&theme=dark" alt="MySQL, PostgreSQL e MongoDB" />
-</p>
-
-### Mobile
-
-<p align="left">
-    <img src="https://skillicons.dev/icons?i=react,flutter,dart&theme=dark" alt="React Native, Flutter e Dart" />
-</p>
-
-### Ferramentas, DevOps e infraestrutura
-
-<p align="left">
-    <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,postman,supabase,figma,vscode&theme=dark" alt="Git, GitHub, GitHub Actions, Docker, Postman, Supabase, Figma e VS Code" />
-</p>
-
-### Machine Learning e Inteligência Artificial
-
-<p align="left">
-    <img src="https://skillicons.dev/icons?i=python,tensorflow&theme=dark" alt="Python, TensorFlow" />
+    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,prisma,express,fastapi,python,mysql,postgres,mongodb,flutter,dart,git,github,githubactions,docker,postman,supabase,figma,vscode,tensorflow&theme=light" />
 </p>
 
 ---
@@ -311,19 +292,6 @@ contra chefes ao final de cada fase.
         width="99%"
         src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AndreHVentura&theme=github_dark"
         alt="Histórico de contribuições"
-    />
-</p>
-
-<p align="center">
-    <img
-        width="49%"
-        src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AndreHVentura&theme=github_dark"
-        alt="Estatísticas do GitHub"
-    />
-    <img
-        width="49%"
-        src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AndreHVentura&theme=github_dark"
-        alt="Linguagens mais utilizadas por commit"
     />
 </p>
 
