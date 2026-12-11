@@ -282,28 +282,3 @@ contra chefes ao final de cada fase.
 ![Audacity](https://img.shields.io/badge/Audacity-131C27?style=flat-square&logo=audacity&logoColor=0000CC)
 ![LMMS](https://img.shields.io/badge/LMMS-131C27?style=flat-square)
 ![Bfxr](https://img.shields.io/badge/Bfxr-131C27?style=flat-square)
-
----
-
-## Estatísticas
-
-<p align="center">
-    <img
-        width="99%"
-        src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AndreHVentura&theme=tokyonight"
-        alt="Histórico de contribuições"
-    />
-</p>
-
-<p align="center">
-    <img
-        width="49%"
-        src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AndreHVentura&theme=tokyonight"
-        alt="Linguagens mais utilizadas por repositório"
-    />
-    <img
-        width="49%"
-        src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=AndreHVentura&theme=tokyonight&utcOffset=-3"
-        alt="Horários de contribuição"
-    />
-</p>
