@@ -1,132 +1,128 @@
 
-<div align="center">
+# Hello World! Eu sou André Ventura
 
-# &lt;/&gt; Andre.Dev
+### `{Analista de Requisitos & Desenvolvedor de Software}`
 
-### André Ventura
+*`Analista de Requisitos`* *`Desenvolvimento de Software`* *`Inteligência Artificial`* *`Análise de Dados`*
 
-**Analista de Requisitos | Desenvolvedor Web e Mobile**
+Sou Analista de Requisitos e estudante de Desenvolvimento de Software Multiplataforma. Atuo no levantamento e documentação de requisitos, mapeamento de processos, organização de backlogs e testes de qualidade e unitários. Também tenho experiência prática com desenvolvimento web, integração de APIs, bancos de dados e suporte técnico, conectando as necessidades do negócio a soluções tecnológicas funcionais.
+Acredito que a combinação entre tecnologia, pensamento analítico e compreensão dos processos de negócio é fundamental para desenvolver soluções eficientes e gerar valor.
+Você pode conhecer meus projetos acadêmicos, profissionais e pessoais através do meu portfólio [Andre.Dev](https://andrehventura.github.io/AndreDev/) e dos meus [repositórios no GitHub](https://github.com/AndreHVentura?tab=repositories).
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andrehventura/)
-[![Portfolio](https://img.shields.io/badge/Portfólio-18181B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://andrehventura.github.io/AndreDev/)
-[![GitHub](https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AndreHVentura)
-
-</div>
-
----
-
-## Sobre mim
-
-Sou estudante de Desenvolvimento de Software Multiplataforma
-na FATEC Jacareí e técnico em Desenvolvimento de Sistemas.
-
-Minha trajetória na área de tecnologia envolve análise de
-requisitos, desenvolvimento de software, suporte técnico
-e participação em projetos colaborativos.
-
-Tenho interesse em conectar as necessidades do negócio
-à tecnologia, desenvolvendo soluções funcionais,
-acessíveis e orientadas às necessidades dos usuários.
-
-## Áreas de atuação
-
-- Análise e documentação de requisitos
-- Desenvolvimento Web e Mobile
-- Modelagem de processos
-- Desenvolvimento e integração de APIs
-- Banco de dados
-- Metodologias ágeis
-- Testes e qualidade de software
+<p align="left">
+    <a href="https://www.linkedin.com/in/andrehventura/">
+        <img
+            alt="LinkedIn"
+            title="Meu perfil no LinkedIn"
+            src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"
+        />
+    </a>
+    <a href="mailto:andrehventura21@gmail.com">
+        <img
+            alt="Gmail"
+            title="Entre em contato"
+            src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"
+        />
+    </a>
+    <img
+        alt="Experiência"
+        title="Experiência profissional"
+        src="https://img.shields.io/badge/Experiência-4%2B%20anos-138A60?style=for-the-badge&labelColor=30363D"
+    />
+    <img
+        alt="Linguagens de programação"
+        title="Linguagens de programação"
+        src="https://img.shields.io/badge/Linguagens-5%2B%20-3178C6?style=for-the-badge&labelColor=30363D&logo=codeigniter&logoColor=white"
+    />
+</p>
 
 ---
 
 ## Habilidades técnicas
 
-### Linguagens e tecnologias Web
+### Front-end
 
-![Linguagens](https://skillicons.dev/icons?i=js,ts,py,java,html,css)
+<p align="left">
+    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react&theme=dark" alt="HTML, CSS, JavaScript, TypeScript e React" />
+</p>
 
-### Frameworks e bibliotecas
+### Back-end
 
-![Frameworks](https://skillicons.dev/icons?i=react,nodejs,express,styledcomponents)
+<p align="left">
+    <img src="https://skillicons.dev/icons?i=nodejs,prisma,express,fastapi,python&theme=dark" alt="Node.js, PHP, Prisma, Express, FastApi e Python" />
+</p>
 
-### Bancos de dados
+### Banco de dados
 
-![Databases](https://skillicons.dev/icons?i=mysql,postgres,mongodb)
+<p align="left">
+    <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&theme=dark" alt="MySQL, PostgreSQL e MongoDB" />
+</p>
 
-### Ferramentas de desenvolvimento
+### Mobile
 
-![Tools](https://skillicons.dev/icons?i=git,github,docker,vscode,figma,postman)
+<p align="left">
+    <img src="https://skillicons.dev/icons?i=react,flutter,dart&theme=dark" alt="React Native, Flutter e Dart" />
+</p>
 
----
+### Ferramentas, DevOps e infraestrutura
 
-## Formação acadêmica
+<p align="left">
+    <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,postman,supabase,figma,vscode&theme=dark" alt="Git, GitHub, GitHub Actions, Docker, Postman, Supabase, Figma e VS Code" />
+</p>
 
-**FATEC Jacareí**  
-Desenvolvimento de Software Multiplataforma  
-2023 – 2028 | Em andamento
+### Machine Learning e Inteligência Artificial
 
-**Ensino Técnico**  
-Desenvolvimento de Sistemas  
-Concluído em 2023
-
----
-
-## Metodologias e competências
-
-![Scrum](https://img.shields.io/badge/Scrum-27272A?style=flat-square)
-![Product Owner](https://img.shields.io/badge/Product_Owner-27272A?style=flat-square)
-![Kanban](https://img.shields.io/badge/Kanban-27272A?style=flat-square)
-![Requirements](https://img.shields.io/badge/Análise_de_Requisitos-27272A?style=flat-square)
-![User Stories](https://img.shields.io/badge/User_Stories-27272A?style=flat-square)
-![Backlog](https://img.shields.io/badge/Product_Backlog-27272A?style=flat-square)
-![Software Testing](https://img.shields.io/badge/Software_Testing-27272A?style=flat-square)
-
-Experiência em projetos desenvolvidos por meio da
-Aprendizagem Baseada em Projetos (ABP), aplicando
-metodologias ágeis, levantamento de requisitos,
-planejamento de entregas e desenvolvimento colaborativo.
+<p align="left">
+    <img src="https://skillicons.dev/icons?i=python,tensorflow&theme=dark" alt="Python, TensorFlow" />
+</p>
 
 ---
 
-## Projetos em destaque
+## Destaque
 
-| Projeto | Descrição | Repositório |
-| :--- | :--- | :---: |
-| Andre.Dev | Portfólio profissional e acadêmico | [Acessar](https://github.com/AndreHVentura/AndreDev) |
-| Cloud.io | Projeto acadêmico de desenvolvimento de software | [Acessar](https://github.com/AndreHVentura/Cloud.io) |
-| Call of Abyss | Projeto de desenvolvimento de jogo independente | [Acessar](https://github.com/AndreHVentura/Call_of_Abyss) |
+### Andre.Dev — Portfólio profissional
 
-Conheça também meus projetos acadêmicos, minhas
-contribuições individuais e as tecnologias utilizadas
-em meu portfólio.
+Aplicação web desenvolvida para apresentar minha trajetória
+profissional, formação acadêmica, habilidades técnicas e
+projetos desenvolvidos durante minha formação.
 
-[**Acessar portfólio completo**](https://andrehventura.github.io/AndreDev/)
+**Principais funcionalidades:**
+
+- Interface responsiva.
+- Alternância entre temas claro e escuro.
+- Apresentação de projetos acadêmicos e profissionais.
+- Carrossel interativo de projetos.
+- Organização das competências por área de atuação.
+
+**Tecnologias utilizadas:**
+
+![HTML](https://img.shields.io/badge/HTML5-131C27?style=flat-square&logo=html5)
+![CSS](https://img.shields.io/badge/CSS3-131C27?style=flat-square&logo=css&logoColor=1572B6)
+![JavaScript](https://img.shields.io/badge/JavaScript-131C27?style=flat-square&logo=javascript)
+![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-131C27?style=flat-square&logo=github)
+
+<p align="left">
+    <a href="https://github.com/AndreHVentura/AndreDev">
+        <img src="https://img.shields.io/badge/Repositório-30363D?style=for-the-badge&logo=github&logoColor=white" alt="Repositório" />
+    </a>
+    <a href="https://andrehventura.github.io/AndreDev/">
+        <img src="https://img.shields.io/badge/Visualizar_Projeto-138A60?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visualizar projeto" />
+    </a>
+</p>
 
 ---
 
-## Atividade no GitHub
+## Estatísticas
 
-<div align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=AndreHVentura&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats"/>
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AndreHVentura&layout=compact&theme=github_dark&hide_border=true" alt="Most Used Languages"/>
-
-</div>
-
-<div align="center">
-
-<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=AndreHVentura&theme=github-dark&hide_border=true" alt="Contribution Graph"/>
-
-</div>
-
----
-
-<div align="center">
-
-**&lt;/&gt; Andre.Dev**
-
-Tecnologia, desenvolvimento e inovação.
-
-</div>
+<p align="center">
+    <img
+        width="55%"
+        src="https://github-readme-stats.vercel.app/api?username=AndreHVentura&show_icons=true&include_all_commits=true&locale=pt-br&bg_color=131C27&title_color=35DFA0&text_color=FFFFFF&icon_color=35DFA0&border_color=303D4C"
+        alt="Estatísticas do GitHub"
+    />
+    <img
+        width="42%"
+        src="https://github-readme-stats.vercel.app/api/top-langs/?username=AndreHVentura&layout=compact&custom_title=Tecnologias&langs_count=8&bg_color=131C27&title_color=35DFA0&text_color=FFFFFF&border_color=303D4C"
+        alt="Linguagens mais utilizadas"
+    />
+</p>
