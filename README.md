@@ -306,9 +306,6 @@ contra chefes ao final de cada fase.
 
 ## Estatísticas
 
-
-## Estatísticas
-
 <p align="center">
     <img
         width="99%"
