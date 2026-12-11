@@ -290,7 +290,7 @@ contra chefes ao final de cada fase.
 <p align="center">
     <img
         width="99%"
-        src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AndreHVentura&theme=github_dark"
+        src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AndreHVentura&theme=tokyonight"
         alt="Histórico de contribuições"
     />
 </p>
@@ -298,12 +298,12 @@ contra chefes ao final de cada fase.
 <p align="center">
     <img
         width="49%"
-        src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AndreHVentura&theme=github_dark"
+        src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AndreHVentura&theme=tokyonight"
         alt="Linguagens mais utilizadas por repositório"
     />
-     <img
+    <img
         width="49%"
-        src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=AndreHVentura&theme=github_dark&utcOffset=-3"
+        src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=AndreHVentura&theme=tokyonight&utcOffset=-3"
         alt="Horários de contribuição"
     />
 </p>
