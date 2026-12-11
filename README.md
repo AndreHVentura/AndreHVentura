@@ -3,8 +3,6 @@
 
 ### `{Analista de Requisitos & Desenvolvedor de Software}`
 
-*`Analista de Requisitos`* *`Desenvolvimento de Software`* *`Inteligência Artificial`* *`Análise de Dados`*
-
 Sou Analista de Requisitos e estudante de Desenvolvimento de Software Multiplataforma. Atuo no levantamento e documentação de requisitos, mapeamento de processos, organização de backlogs e testes de qualidade e unitários. Também tenho experiência prática com desenvolvimento web, integração de APIs, bancos de dados e suporte técnico, conectando as necessidades do negócio a soluções tecnológicas funcionais.
 Acredito que a combinação entre tecnologia, pensamento analítico e compreensão dos processos de negócio é fundamental para desenvolver soluções eficientes e gerar valor.
 Você pode conhecer meus projetos acadêmicos, profissionais e pessoais através do meu portfólio [Andre.Dev](https://andrehventura.github.io/AndreDev/) e dos meus [repositórios no GitHub](https://github.com/AndreHVentura?tab=repositories).
@@ -13,8 +11,7 @@ Você pode conhecer meus projetos acadêmicos, profissionais e pessoais através
     <a href="https://www.linkedin.com/in/andrehventura/">
         <img
             alt="LinkedIn"
-            title="Meu perfil no LinkedIn"
-            src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"
+            src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin-white&logoColor=white"
         />
     </a>
     <a href="mailto:andrehventura21@gmail.com">
