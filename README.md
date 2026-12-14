@@ -29,7 +29,7 @@ Você pode conhecer meus projetos acadêmicos, profissionais e pessoais através
             src="https://custom-icon-badges.demolab.com/badge/Portfólio-138A60?style=for-the-badge&logo=globe&logoColor=white"
         />
     </a>
-    <a href="./assets/curriculo.pdf">
+    <a href="./assets/Andre_Ventura_CV_Desenvolvedor.pdf">
         <img
             alt="Currículo"
             title="Visualizar meu currículo"
